@@ -6,19 +6,28 @@ I. Amendments:
 First Ten Amendments passed by Congress September 25, 1789:  Bill of Rights
 1st Amendment
 
+
 “Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the government for a redress of grievances”
+
 
 Freedom of religion 
 Establishment clause – congress shall make no law “respecting” and establishment of religion.
 Separation of tax dollars from religious purposes
 Separation of religion from government and state practices 
 
+
 Free exercise clause- congress shall make no law prohibiting the free exercise of religion 
+
+
 We can exercise any religion as long as it doesn’t break any laws Cant practice religious traditions that are against the law
 Example: killing babies at the alter
+
+
 Has to be practiced by many 
 Tax dollars cannot be used for religious purposes
 Example: Building churches, etc.
+
+
 Catholic schools are given grants from the government, but can only use it for non-religious purposes
 Classrooms, auditorium, school supplies, etc.
 “abridging the freedom of speech”
@@ -31,6 +40,7 @@ Not absolute
 Petition the government for a redress of grievances
 Protect your property 
 Things the government does should not affect your property
+
 
 “Or of the press”
 You can publicly say whatever you want unless you claim something about someone in the public arena that isn’t true 
@@ -46,6 +56,7 @@ Helps protect people of the parade and people surrounding parade
 
 2nd Amendment
 “A well regulated militia, being necessary to the security of a free State, the right of the people to keep and bear arms, shall not be infringed.”
+
 
 Right to bear arms is not absolute either
 Have to be of certain age, mental stability, only certain guns 
@@ -65,6 +76,7 @@ Granted rights or rights that protect us from the government
 Have to have a concealed license and driver license with you at all times of possession
 With a license you are granted the right to carry a weapon with immediate access (purse, waist, car)  
 Don’t have to disclose to officer you have a weapon in the car
+
 
 4th Amendment
 “The right of the people to be secure in their persons, houses, papers and effects, against unreasonable searches and seizures, shall not be violated, and no warrants shall issue, but upon probable cause, supported by oath or affirmation, and particularly describing the place to be searched, and the person or things to be seized”
@@ -97,6 +109,7 @@ Allows law enforcement officer to stop and frisk briefly on reasonable suspicion
 Still used as a standard for probable cause
 Possible cause- cause that something could happen
 Probable cause- cause that something is most likely to happen
+
 
 5th Amendment
 “No person shall be held to answer for a capital, or otherwise infamous crime, unless on a presentment or indictment of a grand jury, except in cases arising in the land or naval forces, or in the militia, when in actual service in time of war or public danger; nor shall any person be subject for the same offense to be twice put in jeopardy of life or limb; nor shall be compelled in any criminal case to be a witness against himself, nor be deprived of life, liberty, or property, without due process of law; nor shall private property be taken for public use without just compensation.”
@@ -142,6 +155,7 @@ Everyone has the right to their constitutional rights regardless of their prosec
 “nor shall private property be taken for public use without just compensation”
 The government is allowed to take private property for public use as long as they provide a fair compensation ($) 
 
+
 6th Amendment
 
 “In all criminal prosecutions, the accused shall enjoy the right to a speedy and public trial, by an impartial jury of the State and district wherein the crime shall have been committed, which district shall have been previously ascertained by law, and to be informed of the nature and cause of the accusation; to be confronted with the witnesses against him; to have compulsory process for obtaining witnesses in his favor, and to have the assistance of counsel for his defense.”
@@ -182,12 +196,14 @@ Examples of cruel and unusual punishment:
 Mattress being too thin, food not sufficient, lights or temperature not adequate 
 
 
+
 II. Cases:
 Precedent- cases that preceded your case
 What happened before. Prior cases to help me argue to the judge by comparing the facts of this case to precedent cases. 
 Not to unsettle things that are already settled
 If you are to establish a legal rule, then it should stay, don’t mess with it
 Let the decision stand 
+
 
 Advantages: 
 Certainty in the law
@@ -196,6 +212,7 @@ Equity in the law
 “Why should you be treated differently than I am treated in the same set of circumstances?” 
 Makes judicial decision making easier
 judicial efficiency 
+
 
 
 Disadvantages:
@@ -219,6 +236,8 @@ Pendergrass
 Husband could only use force if there is no malice and no long lasting injuries
 Precedent by analogy from the Pendergrass case
 
+
+
 State vs Pendergrass 
 Special relationships
 Relationship between teacher and student
@@ -238,6 +257,8 @@ But said that teacher doesn’t have unlimited authority
 As long as there is no permanent injury to child, and malice by teacher while punishing student, then courts will allow it
 Correction is a role that is not spared
 Need discipline to be able to teach
+
+
 
 State vs Black
 Husband is responsible for the acts of his wife. The judge ruled law permits the husband to use the necessary force to control wife so she would behave; however, he can only use enough force to where there is no malice and are no long lasting injuries
@@ -265,6 +286,7 @@ Husband could only use force to where there is no malice or no long lasting inju
 Precedent by analogy from the Pendergrass case
 
 
+
 State vs. Mabrey
 Status:
 Found not guilty for assault
@@ -277,6 +299,7 @@ The facts present a case of savage and dangerous outrage and though courts do no
 Judge overturned because the husband was malicious
 Precedent:
 Overruled the precedent of the state vs Rhodes case because malice was involved
+
 
 
 State vs. Oliver
@@ -294,6 +317,7 @@ Court does not interact with trivial domestic matters, but injury and malice has
 Precedent:
 Precedent cases didn’t apply because public policy was changing toward spouses.
 Spouses were not allowed to hit each other anymore
+
 
 State vs Rhodes
 Status:
@@ -317,10 +341,10 @@ Than anything doesn’t have those elements qualifies as trifling and doesn’t 
 Precedent:
 Pendagrass v state
 State v Black
-
 Assault: approach
 Battery: contact
 Aggravated battery: injury was huge after battery
+
 
 
 III. Misc:
